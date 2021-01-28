@@ -1,1 +1,0 @@
-Decisions made regarding Technology Selection 
