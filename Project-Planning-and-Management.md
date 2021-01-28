@@ -10,4 +10,6 @@ This project repository includes:
 
 ● Decomposition of each user story into tasks - issues.
 
-● Assignment of tasks to each member of the team. 
+● Assignment of tasks to each member of the team.
+
+You can find it here: https://dev.azure.com/luismorarod98/Odyssey%20Music%20Extension
