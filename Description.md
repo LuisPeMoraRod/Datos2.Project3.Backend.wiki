@@ -11,3 +11,5 @@ The user can interact with this application by the following actions:
 ● Play previous and next songs.
 
 ● Listen to any part of the song with the scroll bar.
+
+This repository contains all Backend programming. Everything related to REST API and Data base is here.
