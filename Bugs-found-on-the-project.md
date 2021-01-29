@@ -1,0 +1,4 @@
+There are several bugs found on this project, these are:
+* Popup window closes automatically after clicking something else in the browser, this bug stops the music. 
+* The audio control from chrome extensions can only be handled from machines with ChromeOS. This functionality was not included since none of the computers of the teammates uses this operating system.
+* The embedded audio can't be played from the background of the extension. The code used to embed the music from Spotify doesn't have any autoplay parameter so it is impossible to play the music from the background (you need the play button).
